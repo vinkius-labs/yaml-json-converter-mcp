@@ -2,7 +2,8 @@
 
 A deterministic formatting and conversion Model Context Protocol (MCP) server that enables autonomous agents to flawlessly translate complex configurations between YAML and JSON syntax, completely bypassing LLM formatting hallucinations.
 
-[![Deploy on Vinkius Cloud](https://img.shields.io/badge/Deploy%20on-Vinkius%20Cloud-blue?style=for-the-badge)](https://vinkius.com/mcp/yamljson-converter)
+[![Deploy on Vinkius Edge](https://img.shields.io/badge/Deploy%20on-Vinkius%20Edge-blue?style=for-the-badge)](https://vinkius.com/mcp/yamljson-converter)
+[![Docker Pulls](https://img.shields.io/docker/pulls/vinkius/yaml-json-converter-mcp?style=for-the-badge&logo=docker&color=2496ed)](https://hub.docker.com/r/vinkius/yaml-json-converter-mcp)
 
 ## The White-Space Hallucination Problem
 
@@ -22,15 +23,22 @@ The **YAML-JSON Converter MCP** solves this by leveraging an industry-standard, 
 * `convert_json_to_yaml`
   * **Function**: Translates JSON objects back into cleanly formatted, highly readable YAML.
 
-## Edge Deployment via Vinkius Cloud
+## Run on Vinkius Edge (Free Edge Hosting)
 
-Attach this server to your infrastructure agents instantly without maintaining parser libraries.
+Vinkius provides **free, highly available edge hosting** using secure V8 isolates. Deploying to the Vinkius Edge is the fastest way to make this MCP server accessible to any AI agent anywhere, with sub-millisecond response times and zero maintenance.
+
+1. Clone this repository
+2. Run the deployment command:
+
+```bash
+npx mcpfusion deploy
+```
+
+That's it. Your MCP server is now live, secure, and ready to be connected to your agents.
 
 👉 **[Access the YAML/JSON Converter MCP on Vinkius](https://vinkius.com/mcp/yamljson-converter)**
 
-Hosted on Vinkius Cloud in secure V8 isolates, this server guarantees sub-millisecond conversion speeds and absolute memory safety for sensitive configuration files.
-
-## Source & Installation
+## Local Development
 
 Constructed using [MCP Fusion](https://www.npmjs.com/package/@mcpfusion/core) for reliable, strictly typed execution.
 

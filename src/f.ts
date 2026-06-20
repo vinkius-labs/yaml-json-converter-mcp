@@ -1,1 +1,1 @@
-import { initVurb } from '@vurb/core'; export const f = initVurb();
+import { initMCPFusion } from '@mcpfusion/core'; export const f = initMCPFusion();

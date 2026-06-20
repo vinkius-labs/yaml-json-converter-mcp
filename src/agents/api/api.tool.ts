@@ -1,4 +1,4 @@
-import { f } from '../../f.js';
+import { f } from '../../mcpfusion.js';
 import { YamlResponsePresenter } from '../../views/index.js';
 import { convertYaml } from '../../engine/logic.js';
 

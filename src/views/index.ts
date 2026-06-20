@@ -1,4 +1,4 @@
-import { createPresenter, ui } from '@vurb/core';
+import { createPresenter, ui } from '@mcpfusion/core';
 import { YamlResponseModel } from '../models/index.js';
 
 export const YamlResponsePresenter = createPresenter('YamlResponse')
