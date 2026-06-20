@@ -2,7 +2,7 @@
 
 A deterministic formatting and conversion Model Context Protocol (MCP) server that enables autonomous agents to flawlessly translate complex configurations between YAML and JSON syntax, completely bypassing LLM formatting hallucinations.
 
-[![Deploy on Vinkius Cloud](https://img.shields.io/badge/Deploy%20on-Vinkius%20Cloud-blue?style=for-the-badge)](https://vinkius.com/mcp/yaml-json-converter)
+[![Deploy on Vinkius Cloud](https://img.shields.io/badge/Deploy%20on-Vinkius%20Cloud-blue?style=for-the-badge)](https://vinkius.com/mcp/yamljson-converter)
 
 ## The White-Space Hallucination Problem
 
@@ -26,7 +26,7 @@ The **YAML-JSON Converter MCP** solves this by leveraging an industry-standard, 
 
 Attach this server to your infrastructure agents instantly without maintaining parser libraries.
 
-👉 **[Access the YAML/JSON Converter MCP on Vinkius](https://vinkius.com/mcp/yaml-json-converter)**
+👉 **[Access the YAML/JSON Converter MCP on Vinkius](https://vinkius.com/mcp/yamljson-converter)**
 
 Hosted on Vinkius Cloud in secure V8 isolates, this server guarantees sub-millisecond conversion speeds and absolute memory safety for sensitive configuration files.
 
